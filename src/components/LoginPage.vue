@@ -3,7 +3,7 @@ import { ref } from "vue";
 import axios from "axios";
 import { state } from "../state.js";
 
-const baseURL = "https://ec-course-api.hexschool.io/v2";
+const baseURL = import.meta.env.VITE_API_URL;
 
 const data = ref({
     username: "",
